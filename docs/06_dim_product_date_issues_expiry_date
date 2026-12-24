@@ -1,0 +1,16 @@
+## 6. Dates (Dim_Product_Master)
+
+### Find
+Expiry_Date used mixed formats (DD/MM/YYYY, YYYY.MM.DD, Mmm DD, YYYY) in 26 rows.
+During validation, SKU-013 (18/11/2027) returned an error because the column was converted without a locale, so day and month were read in the wrong order.
+
+### Fix
+Converted Expiry_Date to Date using the en-GB locale.
+
+### Validate
+| Check | Result |
+|---|---|
+| Errors and empty values | 0 |
+| Date range | 2026-06-17 to 2027-12-28 |
+| Mismatch with Days_To_Expiry (reference date 2026-11-10) | 0 |
+| Expired products (Days_To_Expiry < 0) | 30 |
