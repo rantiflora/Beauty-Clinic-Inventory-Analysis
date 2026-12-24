@@ -1,0 +1,18 @@
+### Find
+Most columns had no defined type (ABC 123). Expiry_Date used mixed formats in 26 rows.
+
+### Fix
+| Data type | Columns |
+|---|---|
+| Text (15) | Product_ID, Parent_Product_ID, Product_Name, Category, Sub_Category, Usage_Type, Product_Variant, Product_Size_Unit, Batch_Number, Storage_Condition, Supplier_ID, Stock_Unit, Stock_Status, What_To_Reorder_Decision, When_To_Reorder_Schedule |
+| Whole Number (8) | Shelf_Life_Months, Current_Stock, Safety_Stock, Reorder_Point_ROP, Days_To_Expiry, Suggested_Reorder_Qty, Manufacturing_Cost_JPY, Retail_Unit_Price_JPY |
+| Date (1) | Expiry_Date (Using Locale, en-GB) |
+
+### Validate
+| Check | Result |
+|---|---|
+| Columns with a defined type | 24 of 24 |
+| Errors | 0 |
+| Row count | 300 |
+
+Missing values in Storage_Condition and Shelf_Life_Months are handled in the next step.
