@@ -1,0 +1,28 @@
+## Business Problems (Dim_Product_Master)
+
+### Find
+Checked the price-to-cost ratio (normal value is about 3) and looked for negative stock.
+
+| Product_ID | Finding |
+|---|---|
+| SKU-043 | Retail price 360,000 (ratio 529) |
+| SKU-133 | Manufacturing cost 127,500 (ratio 0.02) |
+| SKU-026, SKU-116, SKU-206 | Negative stock, but status shows "Healthy Stock" |
+
+### Fix
+| Product_ID | Action | Evidence |
+|---|---|---|
+| SKU-043 | Price changed to 2,140 | Sales transaction amounts and variant SKU-044 |
+| SKU-133 | Cost changed to 930 | Purchase order totals and variant SKU-134 |
+| SKU-026, SKU-116, SKU-206 | Flagged only | Actual stock is unknown and needs a physical count |
+
+Added a Data_Flag column to mark corrected and problematic rows.
+
+### Validate
+| Check | Result |
+|---|---|
+| Price corrected | 1 |
+| Cost corrected | 1 |
+| Negative stock | 3 |
+| Row count | 300 |
+| Column count | 25 |
