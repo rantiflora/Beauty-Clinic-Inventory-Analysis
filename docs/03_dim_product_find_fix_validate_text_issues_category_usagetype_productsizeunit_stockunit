@@ -1,0 +1,22 @@
+### Find
+Checked value variations with the column filter, and extra spaces with a temporary column:
+`[column] <> Text.Trim([column]) or Text.Contains([column], "  ")`
+
+| Column | Finding | Rows |
+|---|---|---|
+| Category | 13 variations of 3 categories (spaces and inconsistent casing) | 28 rows with extra spaces |
+| Usage_Type | Leading or trailing spaces | 24 |
+| Product_Size_Unit | Leading or trailing spaces | 25 |
+| Stock_Unit | Leading or trailing spaces | 37 |
+
+### Fix
+1. Trimmed all four columns.
+2. Replaced double spaces with a single space in Category.
+3. Applied Capitalize Each Word to Category only.
+
+### Validate
+| Check | Result |
+|---|---|
+| Category values | 3 (Skincare, Pharma & Prescription, Doctor Treatment) |
+| Rows with extra spaces | 0 |
+| Row count | 300 |
