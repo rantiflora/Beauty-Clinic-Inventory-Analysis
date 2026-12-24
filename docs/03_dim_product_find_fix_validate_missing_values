@@ -1,0 +1,19 @@
+## 5. Missing Values (Dim_Product_Master)
+
+### Find
+Checked all columns with Column quality (entire data set).
+
+| Column | Missing rows |
+|---|---|
+| Storage_Condition | 12 |
+| Shelf_Life_Months | 10 |
+
+### Fix
+Filled the missing values from other variants with the same Parent_Product_ID, using fill down and fill up within each product group. All variants of a product share the same value, so no guessing was needed.
+
+### Validate
+| Check | Result |
+|---|---|
+| Empty values | 0 |
+| Errors | 0 |
+| Row count | 300 |
