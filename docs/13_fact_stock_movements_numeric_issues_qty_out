@@ -1,0 +1,10 @@
+
+### Find
+14 negative and 12 decimal values in Qty_Out.
+
+### Fix
+Added Qty_Flag, then applied absolute value and round down, and set Whole Number.
+All 21 affected retail rows match Net_Amount_JPY. The 5 internal usage rows cannot be verified.
+
+### Validate
+0 negative or decimal values, 0 errors, 5000 rows.
