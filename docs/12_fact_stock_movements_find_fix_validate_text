@@ -1,0 +1,12 @@
+### Find
+40 rows in Product_ID had extra spaces or lowercase letters.
+
+### Fix
+Trimmed and converted Product_ID to uppercase.
+
+### Validate
+| Check | Result |
+|---|---|
+| Unclean Product_ID | 0 |
+| Product_ID not found in Dim_Product_Master (Left Anti Join) | 0 |
+| Row count | 5000 |
