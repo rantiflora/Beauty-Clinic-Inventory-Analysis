@@ -1,0 +1,20 @@
+### Find
+| Column | Missing rows | Detail |
+|---|---|---|
+| Channel_Room | 36 | - |
+| Discount_Pct | 60 | 22 Doctor Procedure Usage, 38 Patient Retail Sale |
+
+### Fix
+| Column | Action |
+|---|---|
+| Channel_Room | Filled with "Unknown" |
+| Discount_Pct (Doctor Procedure Usage) | Filled with 0, internal usage is not sold |
+| Discount_Pct (Patient Retail Sale) | Pending, will be calculated from Net_Amount_JPY after Product_ID and Qty_Out are cleaned |
+
+### Validate
+| Check | Result |
+|---|---|
+| Channel_Room empty values | 0 |
+| Discount_Pct empty values | 38 (pending) |
+| Errors | 0 |
+| Row count | 5000 |
