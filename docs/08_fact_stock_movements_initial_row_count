@@ -1,0 +1,7 @@
+## 8. Initial Row Count (Fact_Stock_Movements)
+
+Removed 3 banner rows and promoted headers before counting.
+
+| Table | Initial rows | Columns |
+|---|---|---|
+| Fact_Stock_Movements | 5015 | 9 |
