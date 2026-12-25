@@ -1,0 +1,24 @@
+## 10. Data Types (Fact_Stock_Movements)
+
+### Find
+- Movement_Date: mixed formats, 80 rows in DD/MM/YYYY
+- Net_Amount_JPY: 20 rows stored as text with ¥
+- Converting types before cleaning caused errors in both columns
+
+### Fix
+1. Removed ¥ and commas from Net_Amount_JPY.
+2. Set all data types in one step using the en-GB locale.
+
+| Data type | Columns |
+|---|---|
+| Text (4) | Movement_ID, Product_ID, Movement_Type, Channel_Room |
+| Whole Number (2) | Net_Amount_JPY, Profit_Amount_JPY |
+| Decimal Number (2) | Qty_Out, Discount_Pct |
+| Date (1) | Movement_Date |
+
+### Validate
+| Check | Result |
+|---|---|
+| Errors | 0 |
+| Row count | 5000 |
+| Empty values | Only Channel_Room and Discount_Pct, handled in later steps |
