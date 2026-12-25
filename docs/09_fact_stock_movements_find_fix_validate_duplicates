@@ -1,0 +1,11 @@
+### Find
+15 duplicated Movement_ID (30 rows).
+
+### Fix
+Removed duplicates based on Movement_ID.
+
+### Validate
+| Check | Result |
+|---|---|
+| Rows | 5015 → 5000 |
+| Remaining duplicates | 0 |
