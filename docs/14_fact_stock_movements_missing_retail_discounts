@@ -1,0 +1,15 @@
+### Find
+38 Patient Retail Sale rows had no Discount_Pct, although Net_Amount_JPY was recorded.
+
+### Fix
+1. Merged Retail_Unit_Price_JPY from Dim_Product_Master (Left Outer Join on Product_ID).
+2. Calculated: 1 - Net_Amount_JPY / (Qty_Out x Retail_Unit_Price_JPY).
+3. Removed the old column and the temporary price column.
+
+### Validate
+| Check | Result |
+|---|---|
+| Empty values and errors | 0 |
+| Discount values | 0, 0.05, 0.1, 0.15 |
+| Row count | 5000 |
+| Column count | 10 |
