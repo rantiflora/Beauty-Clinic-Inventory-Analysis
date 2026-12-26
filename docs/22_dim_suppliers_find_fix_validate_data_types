@@ -1,0 +1,15 @@
+## Data Types (Dim_Suppliers)
+
+### Find
+Contract_Lead_Time_Days had 1 row stored as text ("10 days"). Columns had no defined type.
+
+### Fix
+Removed "days", trimmed spaces, and set data types.
+
+| Data type | Columns |
+|---|---|
+| Text (6) | Supplier_ID, Supplier_Name, Supplier_Origin, City_Country, Payment_Terms, Account_Status |
+| Whole Number (3) | Contract_Lead_Time_Days, Avg_Supplier_Delay_Days, Standard_MOQ |
+
+### Validate
+0 errors, 0 empty values, 8 rows.
