@@ -1,0 +1,21 @@
+### Find
+- Order_Qty: 12 rows stored as text with "pcs"
+- Other columns had no defined type
+- Actual_Arrival_Date and Supplier_Delay_Days: 18 empty rows (In-Transit / Pending)
+
+### Fix
+1. Removed "pcs" from Order_Qty and trimmed spaces.
+2. Set data types.
+
+| Data type | Columns |
+|---|---|
+| Text (4) | PO_Number, Supplier_ID, Product_ID, Delivery_Status |
+| Whole Number (4) | Order_Qty, Total_PO_Cost_JPY, Expected_Lead_Time_Days, Supplier_Delay_Days |
+| Date (3) | Order_Date, Expected_Arrival_Date, Actual_Arrival_Date |
+
+### Validate
+| Check | Result |
+|---|---|
+| Errors | 0 |
+| Empty values | 18, kept because the orders have not arrived |
+| Row count | 600 |
