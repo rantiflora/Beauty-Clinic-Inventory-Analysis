@@ -1,0 +1,13 @@
+## Duplicates (Dim_Suppliers)
+
+### Find
+1 duplicated Supplier_ID: SUP-01 (2 rows).
+
+### Fix
+Removed duplicates based on Supplier_ID.
+
+### Validate
+| Check | Result |
+|---|---|
+| Rows | 9 → 8 |
+| Remaining duplicates | 0 |
