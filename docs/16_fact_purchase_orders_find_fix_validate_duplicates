@@ -1,0 +1,13 @@
+Duplicates (Fact_Purchase_Orders)
+
+### Find
+5 duplicated PO_Number (10 rows): PO-2026-1006, 1121, 1241, 1361, 1481.
+
+### Fix
+Removed duplicates based on PO_Number.
+
+### Validate
+| Check | Result |
+|---|---|
+| Rows | 605 → 600 |
+| Remaining duplicates | 0 |
