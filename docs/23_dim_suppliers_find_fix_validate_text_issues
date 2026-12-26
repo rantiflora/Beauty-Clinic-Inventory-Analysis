@@ -1,0 +1,10 @@
+## Text Issues (Dim_Suppliers)
+
+### Find
+Supplier_ID and Supplier_Origin had extra spaces and inconsistent casing.
+
+### Fix
+Trimmed both columns, converted Supplier_ID to uppercase, and capitalized Supplier_Origin.
+
+### Validate
+Supplier_ID SUP-01 to SUP-08 is clean, Supplier_Origin has 3 values, 8 rows.
