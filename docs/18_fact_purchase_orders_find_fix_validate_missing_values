@@ -1,0 +1,15 @@
+Missing Values (Fact_Purchase_Orders)
+
+### Find
+| Column | Missing rows |
+|---|---|
+| Actual_Arrival_Date | 18 |
+| Supplier_Delay_Days | 18 |
+
+All 18 rows have the status "In-Transit / Pending".
+
+### Fix
+No change. The values are empty because the orders have not arrived yet.
+
+### Validate
+The 18 empty rows match the 18 In-Transit orders. Row count: 600.
