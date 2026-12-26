@@ -1,0 +1,9 @@
+﻿Supplier_ID,Supplier_Name,Supplier_Origin,City_Country,Contract_Lead_Time_Days,Avg_Supplier_Delay_Days,Standard_MOQ,Payment_Terms,Account_Status
+SUP-01,Tokyo DermaLab Cosmetics Co.,Japan Domestic,"Tokyo, Japan",5,1,25,Net 30,Active
+SUP-02,Osaka Botanical Skin Science,Japan Domestic,"Osaka, Japan",5,1,30,Net 30,Active
+SUP-03,Kyoto Bio-Ferment Laboratories,Japan Domestic,"Kyoto, Japan",6,1,20,Net 30,Active
+SUP-04,Nihon Clinical Pharma Distributors,Japan Domestic,"Yokohama, Japan",6,1,25,Net 45,Active
+SUP-05,Seoul K-Beauty MediSupply Ltd.,South Korea Import,"Seoul, South Korea",8,3,30,Net 30,Active
+SUP-06,Gangnam Aesthetic Bio-Med Inc.,South Korea Import,"Seoul, South Korea",9,4,15,Net 15,Active
+SUP-07,Geneva Swiss Aesthetic Pharma SA,Europe Medical Import,"Geneva, Switzerland",10,4,10,Net 30,Active
+SUP-08,Milan DermaTech Medical Supplies,Europe Medical Import,"Milan, Italy",10,3,15,Net 30,Active
