@@ -1,0 +1,7 @@
+## Initial Row Count (Dim_Suppliers)
+
+Removed 3 banner rows and promoted headers before counting.
+
+| Table | Initial rows | Columns |
+|---|---|---|
+| Dim_Suppliers | 9 | 9 |
