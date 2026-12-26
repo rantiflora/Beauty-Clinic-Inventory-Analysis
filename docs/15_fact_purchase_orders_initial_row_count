@@ -1,0 +1,7 @@
+Initial Row Count (Fact_Purchase_Orders)
+
+Removed 3 banner rows and promoted headers before counting.
+
+| Table | Initial rows | Columns |
+|---|---|---|
+| Fact_Purchase_Orders | 605 | 11 |
