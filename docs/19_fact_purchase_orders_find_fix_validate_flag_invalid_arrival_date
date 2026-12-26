@@ -1,0 +1,20 @@
+## 19. Business Problem (Fact_Purchase_Orders)
+
+### Find
+9 orders had a delay of -9 days: the arrival date is earlier than the order date. Their status still shows On-Time (7) or Severe Delay (2).
+
+### Fix
+1. Added a PO_flag column to mark these rows as "Invalid arrival date".
+2. Set Supplier_Delay_Days to empty for the flagged rows.
+
+The real arrival date is unknown, so it was not guessed. Actual_Arrival_Date and Delivery_Status were left unchanged.
+
+### Validate
+| Check | Result |
+|---|---|
+| Flagged rows | 9 |
+| Empty delay values | 27 (18 in transit, 9 invalid) |
+| Negative delay values | 0 |
+| Errors | 0 |
+| Row count | 600 |
+| Column count | 12 |
