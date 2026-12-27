@@ -1,0 +1,9 @@
+Supplier_Name,Supplier_Origin,total_po,persen_telat,rata_delay,lead_time_kontrak,lead_time_aktual
+Milan DermaTech Medical Supplies,Europe Medical Import,32,90.6,3.72,10,13.7
+Geneva Swiss Aesthetic Pharma SA,Europe Medical Import,26,88.5,3.92,10,13.9
+Gangnam Aesthetic Bio-Med Inc.,South Korea Import,92,87.0,3.57,9,12.6
+Seoul K-Beauty MediSupply Ltd.,South Korea Import,88,78.4,3.16,8,11.2
+Nihon Clinical Pharma Distributors,Japan Domestic,86,43.0,0.65,6,6.7
+Kyoto Bio-Ferment Laboratories,Japan Domestic,101,37.6,0.6,6,6.6
+Osaka Botanical Skin Science,Japan Domestic,66,33.3,0.5,5,5.5
+Tokyo DermaLab Cosmetics Co.,Japan Domestic,82,25.6,0.4,5,5.4
