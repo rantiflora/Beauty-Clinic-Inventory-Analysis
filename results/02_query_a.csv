@@ -1,0 +1,6 @@
+Stock_Status,total_sku,total_unit,nilai_modal_jpy
+Healthy Stock,146,13171,42723240
+Expired (Write-Off),30,5333,18238450
+Near Expiry (<30 Days),30,3708,13081530
+Low Stock (Below ROP),34,289,973400
+Stockout (0 Stock),60,0,0
